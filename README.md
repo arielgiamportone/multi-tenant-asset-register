@@ -1,3 +1,7 @@
+<img src="assets/banner.webp" width="100%" alt="multi-tenant-asset-register banner"/>
+
+<p align="center"><b>English</b> · <a href="README.es.md">Español</a></p>
+
 # Multi-Tenant Asset Register
 
 A multi-tenant platform that consolidates public-sector fixed-asset inventories from decades of
